@@ -28,7 +28,7 @@
 <footer><p>🕌 JOM BELAJAR SOLAT SUNAT</p><p>Pendidikan Islam Tingkatan 3</p><p>Semoga ilmu yang dipelajari menjadi amalan.</p></footer>
 <script>
 // Masukkan URL Web App Google Apps Script anda.
-const SCRIPT_URL="MASUKKAN_URL_WEB_APP_ANDA";
+const SCRIPT_URL="https://script.google.com/macros/s/AKfycbyy3ZaF_Y1gquC_0o58Inz0DbkwsX7x_JL9QpaAephsGwM7vvarUeWYWBzWvPqZWtVM8w/exec";
 let student=null,registrationId=null;
 function showSection(id){if(!student){alert('Sila daftar terlebih dahulu.');return}document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
 function message(el,text,type){el.className='notice '+type;el.textContent=text;el.style.display='block'}
